@@ -2,10 +2,13 @@
 In case you place it in singleplayer you have the following options:
 * `/kill @e [tag=PlayerStatue]` Kill all statues in the world
 * `/kill @e [tag=PlayerStatue,distance=..3]` Kill all statues within 3 blocks
-* `/data merge entity @e [tag=PlayerStatue,limit=1,sort=nearest] {Invisible:0b}` Remove the invisibility from a part of the statue so that you can remove it by hitting it (There are areas where you hit the invisible ones and cancel the blow)
+* `/data merge entity @e [tag=PlayerStatue,limit=1,sort=nearest] {Invisible:0b}` Remove the invisibility from a part of the statue so that you can remove it by hitting it (There are some armor stands which are invisible, so if you hit them it wont remove them)
 
 If it is on a server you can:
-* Check if when you grab a flint and right click you have a menu to edit armor stands, in case you do select invisibility and left click on an armor stand, then select another item from your hotbar that is not flint and hit it, repeat the process until no parts of the statue remain
+* Check if the ArmorStandEditor plugin exists (take a flint and right click)
+if it does, then in the menu thats opened click "invisible" (or something like that)
+Then take the flint, , hit an armor stand, then switch to something else and hit the armor stand, and it should be removed.
+repeat until no armor stands remain.
 * If there are plots as the last measure you can use / plot clear (Not recommended)
 * Call an admin and tell him that you messed it up when placing the statue
 
@@ -36,13 +39,13 @@ A: In case you can correctly generate the statue in singleplayer and it does not
 among others, in case of being the last you can try to place the armor stands by hand manually, just remember to look to the WEST
 
 ## Q: Can I speed up the generation of skins?
-A: You can do it by associating **your discord account** in [mineskin](https://mineskin.org/apikey) and entering your API Key in the mod configuration (requires Mod Menu), it must reduce between 1 and 2 seconds between each uploaded skin
+A: You can do it by associating **your discord account** in [mineskin](https://mineskin.org/apikey) and entering your API Key in the mod configuration (requires Mod Menu), it will make uploading skins 1-2 seconds faster
 
 ## Q: Can I put a color name on my statue?
 A: Yes, to format it must be with JSON (I want to improve this but for now it is like this)
 
 ## Q: Can I generate a statue without internet?
-A: No, but if you have previously generated it, you can update its coordinates, address and name
+A: You can't, but if you have previously generated it you can update its coordinates, direction, and name from the mod gui
 ***
 Thanks to 42Richtofen42 for inspiring me with your two statues at Luxwander, it never would have occurred to me
 
