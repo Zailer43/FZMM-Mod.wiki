@@ -9,18 +9,20 @@ If it is on a server you can:
 if it does, then in the menu thats opened click "invisible" (or something like that)
 Then take the flint, hit an armor stand, then switch to something else and hit the armor stand, and it should be removed.
 repeat until no armor stands remain.
-* If there are plots as the last measure you can use / plot clear (Not recommended)
+* If there are plots as the last measure you can use /plot clear (Not recommended)
 * Call an admin and tell him that you messed it up when placing the statue
 
 ***
 ## Q: I have generated a statue but I don't understand how to place it correctly
-A: You must place a dispenser facing up, a hopper connected to it, place the shulker / barrel on top of the hopper and with a simple redstone mechanism or a lever activate the dispenser until it contains no armor stands
+A: You must place a dispenser **facing up**, a hopper connected to it, place the shulker/barrel on top of the hopper and with a simple redstone mechanism or a lever activate the dispenser until it contains no armor stands
 
 Example:
 
 ![](https://i.imgur.com/tigIB92.png)
 
 **Note**: the mechanism can be anywhere, the statue will not come out on top of the dispenser
+
+**Note 2**: The statue is configured to work with the dispenser facing those directions because of the bug [Rotation NBT tag does not affect armor stand's rotation when placed using an armor stand item](https://bugs.mojang.com/browse/MC-189647)
 
 ## Q: I have generated a statue that looks like the following:
 ![](https://i.imgur.com/7CbxhZU.png)
