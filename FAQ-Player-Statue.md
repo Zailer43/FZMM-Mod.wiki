@@ -7,7 +7,7 @@ In case you place it in singleplayer you have the following options:
 If it is on a server you can:
 * Check if the ArmorStandEditor plugin exists (take a flint and right click)
 if it does, then in the menu thats opened click "invisible" (or something like that)
-Then take the flint, , hit an armor stand, then switch to something else and hit the armor stand, and it should be removed.
+Then take the flint, hit an armor stand, then switch to something else and hit the armor stand, and it should be removed.
 repeat until no armor stands remain.
 * If there are plots as the last measure you can use / plot clear (Not recommended)
 * Call an admin and tell him that you messed it up when placing the statue
