@@ -10,6 +10,7 @@ if it does, then in the menu thats opened click "invisible" (or something like t
 Then take the flint, hit an armor stand, then switch to something else and hit the armor stand, and it should be removed.
 repeat until no armor stands remain.
 * If there are plots as the last measure you can use /plot clear (Not recommended)
+* Cut all entities and blocks in the selected area with `//cut -e` (requires World Edit permissions)
 * Call an admin and tell him that you messed it up when placing the statue
 
 ***
