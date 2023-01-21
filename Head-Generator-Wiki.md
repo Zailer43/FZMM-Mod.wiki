@@ -10,7 +10,9 @@ To add custom heads to Head Generator using a resource pack, there are two diffe
 
 3. To find the heads more easily, you can add them to your favorites.
 
-For example, you can check out the resource pack [FZMM Head generator example.zip](https://github.com/Zailer43/FZMM-Mod/files/10303878/FZMM.Head.generator.example.zip) to see how it's done.
+### Example
+
+You can check out the resource pack [FZMM Head generator example.zip](https://github.com/Zailer43/FZMM-Mod/files/10303878/FZMM.Head.generator.example.zip) to see how it's done.
 
 This example resource pack adds the following textures:
 - Blue mask
@@ -101,6 +103,10 @@ Structure:
 // it is applied after rotating with degrees, this value is optional and by default is false
 }
 ```
+
+### Examples
+You can find examples of the models in: https://github.com/Zailer43/FZMM-Mod/tree/09868b375e84ee86d50fedaca2dcd4e207cd077e/src/main/resources/resourcepacks/fzmm_default_heads/assets/fzmm/models/heads
+
 
 ## Where did you get the heads that the mod currently contains
 
