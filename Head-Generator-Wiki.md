@@ -1,6 +1,8 @@
 ## How to create a resource pack for Head Generator
 
-To add custom heads to Head Generator using a resource pack in version 0.1.0, follow these steps:
+To add custom heads to Head Generator using a resource pack, there are two different ways to generate skins: using "textures" and "models". 
+
+### Textures
 
 1. Create a normal resource pack and place the head textures in the `assets/fzmm/textures/heads` folder. The textures should be 64x16 images or larger in the PNG format, with only the first 64x16 pixels being used.
 
@@ -13,6 +15,92 @@ For example, you can check out the resource pack [FZMM Head generator example.zi
 This example resource pack adds the following textures:
 - Blue mask
 - Ocelot mask
+
+### Models
+
+In version 1.2, the new way of generating skins is using "models", but the previous method of using "textures" is still available. To add custom heads to Head Generator using models, follow these steps:
+
+To add custom heads to Head Generator using models, follow these steps:
+
+1. Create a JSON file in the following folder: `assets/fzmm/models/heads`. The JSON files support the following structure:
+
+```json5
+{
+  "textures": TextureObject[],
+  "steps": StepObject[]
+}
+```
+2. Use the resource pack like any other. When you go to the head generator screen, the heads will be added to the list and arranged alphabetically.
+
+3. To find the heads more easily, you can add them to your favorites.
+
+#### Objects
+
+##### TextureObject
+
+Structure:
+```json5
+{
+  "path": String, // The path of the texture in the resource pack, for example: "fzmm:textures/model_textures/texture.png"
+   "id": String, // The id used to identify the texture for use
+}
+```
+
+#### Possible StepObjects
+
+##### Select texture
+Selects a texture that will be used in the following steps. The default selected texture is the base skin, its id is base_skin
+Structure:
+
+```json5
+{
+"type": "select_texture",
+"texture_id": String // The id defined in textures
+}
+```
+
+##### Delete
+Deletes pixels from the selected area in the final texture
+
+
+Structure:
+```json5
+{
+"type": "delete",
+"area": Area // the area where the pixels will be deleted
+}
+```
+
+##### Copy
+Copies an area from the selected texture and places it in the final texture
+
+Structure:
+```json5
+{
+  "type": "copy",
+
+  "source": Area, // The area of the selected texture where the pixels will be copied
+
+  "destination": Area, // The area of the final texture where the copied pixels will be placed,
+// this value is optional and if not specified, the same values of "source" will be used
+
+  "add_hat_layer": boolean, // if true, it adds the first layer of the source in the destination
+// and adds the second layer of both, this value ignores "hat_layer" of source and destination,
+// this value is optional and by default is false
+
+  "overlap_source_hat" boolean, // if true, it adds the first and second layer of the source in the destination,
+// this value ignores "hat_layer" of source and destination, this value is optional and by default is false
+  
+"degrees": int, // rotates the texture when placing it in the destination but rotating it from its center,
+// this value is optional and by default is 0
+  
+"mirror_horizontal": boolean, // applies a horizontal mirror to the copied texture,
+// it is applied after rotating with degrees, this value is optional and by default is false
+  
+"mirror_vertical": boolean // applies a vertical mirror to the copied texture,
+// it is applied after rotating with degrees, this value is optional and by default is false
+}
+```
 
 ## Where did you get the heads that the mod currently contains
 
