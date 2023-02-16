@@ -104,6 +104,27 @@ Structure:
 }
 ```
 
+#### Area
+Represents an area in a Minecraft skin model, with information about its position, size, and whether it includes the hat layer or not
+
+Structure:
+```json5
+{
+  "offset": String, // The offset of the area
+// Possible values are "HEAD", "BODY", "RIGHT_ARM", "RIGHT_LEG", "LEFT_LEG", "LEFT_ARM"
+
+  "hat_layer": boolean, // Whether the area includes the hat layer or not
+
+  "x": int, // The x coordinate of the top-left corner of the area
+
+  "y": int, // The y coordinate of the top-left corner of the area
+
+  "width": int, // The width of the area
+
+  "height": int // The height of the area
+}
+```
+
 ### Examples
 You can find examples of the models in: https://github.com/Zailer43/FZMM-Mod/tree/09868b375e84ee86d50fedaca2dcd4e207cd077e/src/main/resources/resourcepacks/fzmm_default_heads/assets/fzmm/models/heads
 
