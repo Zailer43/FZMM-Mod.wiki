@@ -1,1 +1,1 @@
-The wiki was moved to https://github.com/Zailer43/FZMM-Mod/tree/1.19.3/dev/docs/en/wiki/player_statue
+The wiki was moved to https://github.com/Zailer43/FZMM-Mod/tree/1.20.4/dev/docs/en/wiki/player_statue
