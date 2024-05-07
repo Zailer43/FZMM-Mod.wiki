@@ -1,1 +1,1 @@
-The wiki was moved to https://github.com/Zailer43/FZMM-Mod/tree/1.20.4/dev/docs/en/wiki/encrypt_book
+The wiki was moved to https://github.com/Zailer43/FZMM-Mod/tree/1.20.5/dev/docs/en/wiki/encrypt_book
