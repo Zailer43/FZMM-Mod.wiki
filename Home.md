@@ -1,1 +1,1 @@
-The wiki was moved to https://github.com/Zailer43/FZMM-Mod/tree/1.20.5/dev/docs/en/wiki
+The wiki was moved to https://github.com/Zailer43/FZMM-Mod/tree/1.21.3/dev/docs/en/wiki
